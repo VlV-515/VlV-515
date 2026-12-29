@@ -15,7 +15,8 @@ Tengo más de 10 años construyendo productos web para operaciones reales: ERP, 
 
 - Construyo y modernizo aplicaciones con Angular. Por ejemplo, llevé un ERP de Angular 6 a Angular 21.
 - Desarrollo el backend que cada función necesita, para entregarla completa.
-- Uso agentes de IA con especificaciones y pruebas, para avanzar más rápido sin perder calidad.
+- Integro asistentes de IA en sistemas sencillos y complejos, incluido un ERP, para resolver consultas y guiar a los usuarios.
+- Uso agentes de IA en el desarrollo, con especificaciones y pruebas, para avanzar más rápido sin perder calidad.
 - Doy mentoría y hago entrevistas técnicas.
 
 ## Proyectos destacados
